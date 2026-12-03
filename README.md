@@ -64,15 +64,4 @@ Exploring reliable AI-powered systems and agentic workflows.
 ## 🌐 Let's Connect:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manoelduran) 
 
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=manoelduran&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=manoelduran&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=manoelduran&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
 "Great software is not just about writing code. It's about designing systems that solve problems, scale with complexity, and remain reliable over time."
-
----
-[![](https://visitcount.itsvg.in/api?id=manoelduran&icon=6&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
