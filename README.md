@@ -8,6 +8,9 @@
   <a href="https://linkedin.com/in/manoelduran">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <a href="https://manoelduran.com">
+  <img src="https://img.shields.io/badge/Website-manoelduran.com-000000?logo=googlechrome&logoColor=white" alt="Website"/>
+</a>
 </p>
 
 ---
