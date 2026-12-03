@@ -65,10 +65,4 @@ SOLID · Clean Architecture · DDD · TDD · REST APIs · Event-Driven Architect
 
 ---
 
-## 🌐 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manoelduran)
-
----
-
 > *"Great software is not just about writing code. It's about designing systems that solve problems, scale with complexity, and remain reliable over time."*
