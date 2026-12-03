@@ -1,19 +1,76 @@
-# 💫 About Me:
-🔭 Software Engineer - Fullstack Developer;<br>🌱 Stack: Node.js, React.js, React Native, Express.js, Next.js, Expo, Nest.js, Docker, AWS; Java, Springboot, Quarkus, Python;<br>📫 https://manoelduran.com/
+👋 Hi, I'm Manoel Duran
+
+Software Engineer | Software Architecture | AI Engineering
+
+I'm a Full-Stack Software Engineer passionate about Software Architecture, Distributed Systems, and Artificial Intelligence.
+
+I have nearly 5 years of experience designing, developing, and delivering software solutions, from understanding business requirements and defining technical architectures to implementation, deployment, and optimization.
+
+I'm particularly interested in building scalable, maintainable, and reliable systems, applying engineering principles such as SOLID, Clean Architecture, DDD, and event-driven architecture.
+
+Currently, I'm deepening my knowledge of AI Engineering, exploring the foundations of modern AI systems, from LLM orchestration and Harness Engineering to RAG pipelines, MCP, and multi-agent architectures.
+
+🧠 What I'm Currently Exploring
+
+AI Engineering: LLM orchestration, Harness Engineering, Agentic Systems, and Multi-Agent Architectures.
+
+RAG & Context Engineering: Retrieval strategies, knowledge retrieval, and context optimization.
+
+Agent Infrastructure: Model Context Protocol (MCP), Agent Skills, tool orchestration, and execution environments.
+
+AI Evaluation & Reliability: DeepEval, evaluation pipelines, guardrails, and agent quality assurance.
+
+Software Architecture: Distributed Systems, Domain-Driven Design, Clean Architecture, and Event-Driven Systems.
+
+🛠️ Core Technologies
+
+Backend & Languages
+
+TypeScript · JavaScript · Node.js · Python · Express · NestJS · Django · FastAPI
+
+Frontend & Mobile
+
+React · Next.js · React Native · Expo
+
+AI & Agentic Systems
+
+LangChain · LangGraph · RAG · MCP · DeepEval · LLM Evaluation · Agentic Workflows
+
+Infrastructure & Cloud
+
+AWS · Docker · Linux · GitHub Actions · CI/CD · Serverless
+
+Databases & Messaging
+
+PostgreSQL · MongoDB · Redis · SQLite · RabbitMQ
+
+Engineering Practices
+
+SOLID · Clean Architecture · DDD · TDD · REST APIs · Event-Driven Architecture · System Design
+
+💼 Professional Focus
+
+Designing and building end-to-end software solutions.
+
+Developing scalable backend services and REST APIs.
+
+Improving application performance, reliability, and observability.
+
+Designing maintainable architectures and evaluating technical trade-offs.
+
+Exploring reliable AI-powered systems and agentic workflows.
 
 
-## 🌐 Socials:
+## 🌐 Let's Connect:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manoelduran) 
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=manoelduran&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=manoelduran&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=manoelduran&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=manoelduran&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+"Great software is not just about writing code. It's about designing systems that solve problems, scale with complexity, and remain reliable over time."
 
 ---
 [![](https://visitcount.itsvg.in/api?id=manoelduran&icon=6&color=0)](https://visitcount.itsvg.in)
